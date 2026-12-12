@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-11T12:48:39.585585+00:00",
+  "updated_at": "2026-12-12T12:57:21.170851+00:00",
   "universe": "All US listed",
   "include_etfs": false,
   "period": "6y",
   "interval": "1d",
   "requested_tickers": 7401,
-  "tickers_with_data": 5364,
-  "missing_tickers": 2037,
+  "tickers_with_data": 3403,
+  "missing_tickers": 3998,
   "sugar_babies_file": "data/sugar_babies.parquet",
-  "sugar_babies_rows": 94,
+  "sugar_babies_rows": 88,
   "sugar_babies_periods": [
     1450,
     1260,
