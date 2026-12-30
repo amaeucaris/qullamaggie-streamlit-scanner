@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-29T05:02:14.908212+00:00",
+  "updated_at": "2026-12-30T03:59:14.119615+00:00",
   "universe": "All US listed",
   "include_etfs": false,
   "period": "18mo",
   "interval": "1d",
-  "requested_tickers": 7374,
-  "tickers_with_data": 4607,
-  "missing_tickers": 2767,
+  "requested_tickers": 7369,
+  "tickers_with_data": 4594,
+  "missing_tickers": 2775,
   "history_file": "data/history_prices.parquet",
   "metrics_file": "data/scanner_metrics.parquet",
   "metrics_breakout_lookback": 20,
-  "metrics_rows": 4192
+  "metrics_rows": 4170
 }
